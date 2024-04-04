@@ -37,6 +37,7 @@ function App() {
   return (
     <>
       <Container>
+          <h1>Kaizen Record APPs</h1>
         <Cards>
           {apps.map((app) => (
             <Card key={app.name} href={app.link}>
