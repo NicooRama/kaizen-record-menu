@@ -1,0 +1,16 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kaizen-record-menu
+    restart: unless-stopped
+    ports:
+      - "9666:80"
+    networks:
+      - default
+      - consus-network
+
+networks:
+  consus-network:
+    external: true

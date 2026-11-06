@@ -1,23 +1,45 @@
-export const apps = [
+export interface KaizenApp {
+    name: string
+    description: string
+    link: string
+    logo: string
+}
+
+export interface ExternalProject extends KaizenApp {
+    domain: string
+    badge: string
+    cta: string
+}
+
+export const apps: KaizenApp[] = [
     {
         name: 'Fitness',
+        description: 'Entrenamientos, rutinas y progreso.',
         link: 'https://kaizenrecord.com/fitness',
-        logo: 'https://kaizenrecord.com/fitness/icons/favicon-196.png',
-    },
-    {
-        name: 'Portfolio',
-        link: 'https://portfolio.kaizenrecord.com',
-        logo: 'https://portfolio.kaizenrecord.com/icons/android-icon-96x96.png',
+        logo: 'https://kaizenrecord.com/fitness/logo192.png',
     },
     {
         name: 'Poke collection',
+        description: 'Tu colección, ordenada y al día.',
         link: 'https://kaizenrecord.com/poke-collection',
         logo: 'https://kaizenrecord.com/poke-collection/icons/favicon-196.png',
     },
-    // {
-    //     name: 'Portfolio',
-    //     link: 'https://kaizenrecord.com/portfolio',
-    //     logo: 'https://kaizenrecord.com/portfolio/icons/favicon-196.png',
-    // },
+    {
+        name: 'Food Diary',
+        description: 'Registro diario de comidas.',
+        link: 'https://kaizenrecord.com/food-diary',
+        logo: 'https://kaizenrecord.com/food-diary/pwa-192x192.png',
+    },
+]
 
+export const otherProjects: ExternalProject[] = [
+    {
+        name: 'Stockear',
+        description: 'Compará precios de supermercados.',
+        link: 'https://stocke.ar',
+        logo: 'https://stocke.ar/logo.png',
+        domain: 'stocke.ar',
+        badge: 'Proyecto independiente',
+        cta: 'Ir a Stockear',
+    },
 ]
