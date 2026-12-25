@@ -44,7 +44,10 @@ function App() {
                                 <div className="external-body">
                                     <div className="external-title-row">
                                         <span className="external-title">{project.name}</span>
-                                        <span className="badge">{project.badge}</span>
+                                        <span className="badge">
+                                            {project.ai && <Icon name="sparkles" size={14} />}
+                                            {project.badge}
+                                        </span>
                                     </div>
                                     <span className="external-desc">{project.description}</span>
                                     <span className="muted small">{project.domain}</span>
